@@ -43,8 +43,7 @@ While the main site highlights my background and hobbies, this domain is focused
 Created and maintained by **Wilson Cunningham**.  
 - Website: [wilsoncunningham.com](https://wilsoncunningham.com)  
 - Projects: [projects.wilsoncunningham.com](https://projects.wilsoncunningham.com)  
-- LinkedIn: [linkedin.com/in/wilsoncunningham](https://linkedin.com/in/wilsoncunningham)  
-
+- LinkedIn: [Wilson Cunningham](https://www.linkedin.com/in/wilson-cunningham-b7b4a2223/)
 
 -------------------------------------------
 To run locally, use the following commands:
